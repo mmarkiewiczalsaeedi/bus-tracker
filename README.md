@@ -2,6 +2,8 @@
 
 An animated map: a marker moves along the bus stops between MIT and Harvard. The stops are fixed coordinates, not live bus data.
 
+![Screenshot](screenshot.jpg)
+
 **Live:** https://mmarkiewiczalsaeedi.github.io/bus-tracker/
 
 Built with JavaScript and Mapbox GL JS during the MIT xPRO full-stack programme.
